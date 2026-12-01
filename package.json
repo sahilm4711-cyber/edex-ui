@@ -103,7 +103,6 @@
     "augmented-ui": "^2.0.0",
     "clean-css": "5.2.1",
     "color": "^5.0.3",
-    "electron-builder": "^22.14.5",
     "geolite2-redist": "^4.0.0",
     "howler": "^2.2.4",
     "maxmind": "^5.1.0",
@@ -133,6 +132,7 @@
   },
   "devDependencies": {
     "electron": "^45.5.0",
+    "electron-builder": "^26.18.0",
     "electron-rebuild": "^3.2.9"
   }
 }
